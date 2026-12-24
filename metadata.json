@@ -1,0 +1,6 @@
+{
+  "name": "Cadence Studio",
+  "description": "Short-video voiceover and MP3 narration studio with waveform preview, pacing controls, and SRT caption export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
